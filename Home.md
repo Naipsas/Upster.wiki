@@ -4,8 +4,8 @@ This project aims to be a **Store-like app** (something like Steam) that follows
 
 ### MVC and Files
 
-* Upster.py: main program script
+* **Main**: Upster.py
 
-* View: ./Classes/View.py
-* Model: ./Classes/Model.py
-* Controller: ./Classes/Controller.py
+* **View**: ./Classes/View.py
+* [**Model**](https://github.com/Naipsas/Upster/wiki/Model-(Model.py-file)): ./Classes/Model.py
+* **Controller**: ./Classes/Controller.py
